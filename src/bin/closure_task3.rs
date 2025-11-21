@@ -1,3 +1,15 @@
+// Task: Lazy Evaluation Pattern with Closures
+//
+// This task demonstrates:
+// - Implementing lazy evaluation by deferring computation using closures
+// - Using FnOnce closures to store expensive computations
+// - Using Option and take() to consume a closure exactly once
+// - Memoization: caching computed values to avoid recomputation on subsequent calls
+// - Generic struct design for storing both the computation and its result
+//
+// Key Learning: Lazy evaluation with closures allows you to defer expensive computations
+// until needed and cache results, improving performance by eliminating redundant calculations.
+
 fn main() {
     let s = String::from("hello");
     let mut lazy_value = Lazy::new(|| {

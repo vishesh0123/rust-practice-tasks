@@ -1,3 +1,14 @@
+// Task: Associated Types in Traits
+//
+// This task demonstrates:
+// - Defining associated types in traits (type Item, type Input, type Output)
+// - Implementing traits with associated types for different concrete types
+// - Using associated types in generic constraints to relate multiple type parameters
+// - Associated types vs. generic parameters: when to use each approach
+// - Accessing associated types in function signatures and bounds
+//
+// Key Learning: Associated types allow traits to define abstract types whose concrete form is determined by each implementing type. This enables more expressive trait designs where different implementations can have different item types while maintaining type relationships at compile time.
+
 fn main() {
     let mut nl = NumberList {
         numbers: Vec::new(),

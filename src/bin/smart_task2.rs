@@ -1,3 +1,13 @@
+// Task: Custom Smart Pointer with Deref and DerefMut traits
+//
+// This task demonstrates:
+// - Implementing the Deref trait for custom types
+// - Implementing the DerefMut trait for mutable dereferencing
+// - Deref coercion in Rust
+// - Using smart pointers to wrap Box<T>
+//
+// Key Learning: Deref and DerefMut traits allow custom smart pointers to behave like references through deref coercion. This enables seamless access to the inner value without explicit method calls.
+
 use std::ops::{Deref, DerefMut};
 
 fn main() {

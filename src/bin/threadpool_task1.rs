@@ -1,3 +1,15 @@
+// Task: Advanced Thread Pool with Channel-Based Job Queue
+//
+// This task demonstrates:
+// - Implementing a thread pool with a job queue using MPSC channels
+// - Worker threads listening for jobs in a loop
+// - Using Arc<Mutex<>> to share the receiver across worker threads
+// - Graceful shutdown by dropping the sender to signal job completion
+// - Type alias for closures: Box<dyn FnOnce() + Send + 'static>
+// - Separating producer (ThreadPool) from consumers (Worker threads)
+//
+// Key Learning: A production-ready thread pool uses channels to decouple job submission from execution, allowing multiple worker threads to process jobs from a shared queue without direct synchronization overhead compared to simpler approaches.
+
 use std::{
     sync::{Arc, Mutex, mpsc},
     thread::{self, JoinHandle},

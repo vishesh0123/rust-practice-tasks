@@ -1,3 +1,14 @@
+// Task: Trait Inheritance and Blanket Implementations
+//
+// This task demonstrates:
+// - Trait inheritance: creating a trait that requires another trait (Debug: Printable)
+// - Default method implementations that depend on other trait methods
+// - Blanket trait implementations: implementing a trait for all types that implement another trait (impl<T: Printable> ToJson for T)
+// - Supertrait requirements and how derived traits enhance functionality
+// - Using inherited traits in generic constraints
+//
+// Key Learning: Trait inheritance enables you to build hierarchy of behaviors where one trait depends on another, and blanket implementations allow you to automatically implement new traits for all existing types meeting certain criteria, reducing boilerplate and extending functionality uniformly.
+
 fn main() {
     let person = Person {
         name: "vishesh".to_string(),

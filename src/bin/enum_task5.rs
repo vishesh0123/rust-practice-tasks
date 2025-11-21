@@ -1,3 +1,16 @@
+// Task: State Machine Pattern with Enums
+//
+// This task demonstrates:
+// - Using enums to represent different states in a system
+// - State transitions based on current state and input
+// - Storing data specific to each state
+// - Complex state machines with multiple variants and data
+// - Conditional logic within match expressions for state transitions
+// - Handling invalid operations based on current state
+// - Real-world application: connection state management
+//
+// Key Learning: Enums are ideal for implementing state machines because they can represent a fixed set of states with unique data for each, and match expressions ensure all states are handled explicitly.
+
 fn main() {
     let mut conn = Connection::new("example.com".to_string());
 

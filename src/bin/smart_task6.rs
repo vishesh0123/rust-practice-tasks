@@ -1,3 +1,13 @@
+// Task: Lazy evaluation with smart pointers
+//
+// This task demonstrates:
+// - Lazy initialization pattern using Box and Option
+// - Storing and executing closures with FnOnce trait
+// - Deferred computation until explicitly forced
+// - Tracking access counts with unsafe pointers
+//
+// Key Learning: Lazy evaluation allows expensive computations to be deferred until needed, and smart pointers enable storing the computed value safely. This pattern is useful for optimizing performance in cases where values may not be used.
+
 fn main() {
     let func = || {
         println!("Computing factorial of 10...");

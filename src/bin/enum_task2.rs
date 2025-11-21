@@ -1,3 +1,15 @@
+// Task: Option<T> Enum - Handling Success and Absence
+//
+// This task demonstrates:
+// - The Option<T> enum for representing values that may or may not exist
+// - The Some(T) variant for holding a value and None variant for absence
+// - Using Option as a return type for functions that might fail
+// - Pattern matching on Option variants
+// - Chaining operations on Option values
+// - Why Rust uses Option<T> instead of null/nil
+//
+// Key Learning: Option<T> is a built-in enum that eliminates null pointer errors by forcing you to explicitly handle the possibility of a missing value at compile time.
+
 fn main() {
     println!(" 2 / 2 : {:?}", safe_divide(2.0, 2.0));
     println!(" 2 / 0 : {:?}", safe_divide(2.0, 0.0));

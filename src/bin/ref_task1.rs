@@ -1,3 +1,13 @@
+// Task: Borrowing Strings with Immutable References
+//
+// This task demonstrates:
+// - How to borrow a String using immutable references (&String)
+// - Passing references to functions without transferring ownership
+// - Multiple operations on borrowed data without modification
+// - The compile-time guarantees of Rust's borrow checker
+//
+// Key Learning: Immutable references allow you to read and analyze data without taking ownership, enabling code reuse and efficient memory management.
+
 fn main() {
     let str = String::from("Currently Learning Ref and Borrow");
     let res = analyze_string(&str);

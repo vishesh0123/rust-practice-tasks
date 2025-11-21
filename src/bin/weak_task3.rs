@@ -1,3 +1,13 @@
+// Task: Observer pattern using Weak references
+//
+// This task demonstrates:
+// - Observer pattern implementation with Weak<T>
+// - Trait objects with Weak references
+// - Subject notifying multiple observers
+// - Automatic observer cleanup when dropped
+//
+// Key Learning: The observer pattern stores observers as Weak<dyn Observer> in the subject. This allows observers to be dropped independently without preventing the subject from functioning. When an observer is dropped, the weak reference becomes invalid and is skipped during notification.
+
 use std::{
     cell::RefCell,
     rc::{Rc, Weak},

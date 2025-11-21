@@ -1,3 +1,15 @@
+// Task: Custom Error Types with Detailed Variants
+//
+// This task demonstrates:
+// - Creating custom error enums with structured data
+// - Implementing Display trait for custom errors
+// - Using enum variants with associated fields for rich error information
+// - Validation logic that returns specific error types
+// - Pattern matching on custom error variants
+//
+// Key Learning: Custom error types let you capture context-specific information about what went wrong.
+// By implementing Display, you can provide user-friendly error messages while keeping detailed data in the error type.
+
 use std::fmt::Display;
 
 fn main() {

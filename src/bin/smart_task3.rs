@@ -1,3 +1,13 @@
+// Task: Drop trait for resource cleanup
+//
+// This task demonstrates:
+// - Implementing the Drop trait for custom cleanup
+// - Automatic resource deallocation
+// - Order of dropping values (LIFO)
+// - Resource acquisition and initialization pattern (RAII)
+//
+// Key Learning: The Drop trait is called automatically when a value goes out of scope, allowing resources like file handles to be properly cleaned up without explicit manual intervention.
+
 fn main() {
     let mut file = FileHandle::open("main.txt");
     file.close();

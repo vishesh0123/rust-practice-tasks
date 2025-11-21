@@ -1,3 +1,17 @@
+// Task: Create a custom smart pointer (MyBox) implementing Deref trait
+//
+// This task covers:
+// - Creating a custom wrapper around Box<T>
+// - Implementing the Deref trait for deref coercion
+// - Combining Drop trait with a custom type
+// - Using into_inner() to extract wrapped values
+// - How deref coercion works with method calls
+// - Generic types with trait bounds
+//
+// Key Learning: The Deref trait enables smart pointers to behave like regular references,
+// allowing automatic dereferencing. This is how Box<T>, Rc<T>, and other smart pointers
+// can be used transparently.
+
 use std::{fmt::Debug, ops::Deref};
 
 use num_traits::ToPrimitive;

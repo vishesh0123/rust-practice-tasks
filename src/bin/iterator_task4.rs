@@ -1,3 +1,16 @@
+// Task: Imperative vs Iterator Programming Paradigms
+//
+// This task demonstrates:
+// - Side-by-side comparison of imperative and functional approaches
+// - Converting nested loops to flat_map() for cartesian products
+// - Using fold() instead of manual accumulation with mutable state
+// - Replacing multi-step filtering chains with functional pipelines
+// - Converting character-level operations using functional methods
+// - Understanding when to use iterator methods vs imperative code
+// - Performance equivalence between functional and imperative styles
+//
+// Key Learning: Iterator-based code expresses intent more clearly than imperative loops while often producing equally efficient machine code, making it the preferred Rust idiom for most data transformations.
+
 use std::collections::HashMap;
 
 fn main() {}

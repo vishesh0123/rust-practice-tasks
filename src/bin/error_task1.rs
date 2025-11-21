@@ -1,3 +1,15 @@
+// Task: Basic Result Type Handling with Match, Unwrap, and Expect
+//
+// This task demonstrates:
+// - Using Result<T, E> to represent fallible computations
+// - Pattern matching on Result variants (Ok and Err)
+// - The unwrap() method to extract values or panic
+// - The expect() method to provide custom panic messages
+// - Creating functions that return Result types
+//
+// Key Learning: Result is Rust's idiomatic way to handle errors. You can match on Results,
+// use unwrap() for quick prototyping (will panic on Err), or use expect() for better error messages.
+
 fn main() {
     let a = SafeCalculator::divide(8, 5);
     match a {

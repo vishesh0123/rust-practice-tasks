@@ -1,3 +1,16 @@
+// Task: Implement a type-state pattern for a network Connection
+//
+// This task demonstrates:
+// - Type-state pattern using generic phantom types
+// - Compile-time guarantees of state transitions
+// - How the type system can prevent invalid operations at compile time
+// - Consuming self to enforce state transitions
+// - Implementing different methods for different type states
+//
+// Key Learning: The type-state pattern uses Rust's type system to encode state
+// machines at compile time. This prevents calling methods on objects in the wrong
+// state (e.g., can't send_data() before authentication), catching bugs at compile time.
+
 struct Disconnected;
 
 #[derive(Debug)]

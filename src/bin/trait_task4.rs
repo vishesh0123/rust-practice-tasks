@@ -1,3 +1,14 @@
+// Task: Dynamic Dispatch and Trait Objects with Box<dyn Trait>
+//
+// This task demonstrates:
+// - Differences between static dispatch (impl Trait) and dynamic dispatch (dyn Trait)
+// - Why impl Trait cannot return different types in if/else branches (compiler needs compile-time size knowledge)
+// - Using Box<dyn Trait> for runtime polymorphism (dynamic dispatch)
+// - Storing different types that implement the same trait in a single collection
+// - The trade-off between static dispatch (zero-cost, monomorphization) and dynamic dispatch (runtime overhead, flexibility)
+//
+// Key Learning: Trait objects (Box<dyn Trait>) enable storing different types that share a trait in the same container at runtime, but sacrifice compile-time type information. Static dispatch (impl Trait) is more efficient when return types are known at compile time.
+
 fn main() {
     let button = create_button("hello");
     let textbox = create_textbox("this is textbox");

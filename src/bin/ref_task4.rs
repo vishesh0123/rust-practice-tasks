@@ -1,3 +1,14 @@
+// Task: Builder Pattern with Mutable References
+//
+// This task demonstrates:
+// - The Builder pattern for constructing complex objects
+// - Method chaining using mutable references
+// - Returning &mut Self to enable fluent API design
+// - Optional configuration fields and flexible construction
+// - Encapsulation of configuration logic
+//
+// Key Learning: The Builder pattern combined with mutable references allows fluent, readable object construction while maintaining flexibility and extensibility.
+
 #[derive(Debug, Default, Clone)]
 struct Config {
     host: String,

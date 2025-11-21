@@ -1,3 +1,14 @@
+// Task: Interior Mutability with RefCell
+//
+// This task demonstrates:
+// - Using RefCell for interior mutability on immutable references
+// - Runtime borrow checking with RefCell instead of compile-time
+// - Mutating data through immutable references (&self)
+// - The difference between RefCell and regular mutable references
+// - Combining RefCell with methods that accept &self
+//
+// Key Learning: RefCell enables interior mutability, allowing you to mutate data through immutable references by deferring borrow checks to runtime, useful for patterns like logging where methods don't explicitly take &mut self.
+
 use std::cell::RefCell;
 
 struct Logger {

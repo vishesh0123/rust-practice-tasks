@@ -1,3 +1,14 @@
+// Task: Ownership, Move Semantics, and Arc in Threads
+//
+// This task demonstrates:
+// - Moving values into thread closures and ownership transfer
+// - Cloning owned types (like String) before moving to threads
+// - Using Arc (Atomic Reference Counting) to share immutable data across threads
+// - Understanding why move closures are necessary in thread spawning
+// - Distinction between cloning data vs sharing references with Arc
+//
+// Key Learning: Arc enables sharing immutable data across multiple threads without cloning, while maintaining memory safety through reference counting. The move keyword ensures closures take ownership, preventing dangling references.
+
 use std::{sync::Arc, thread};
 
 fn main() {

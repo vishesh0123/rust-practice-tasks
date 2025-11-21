@@ -1,3 +1,15 @@
+// Task: Lifetimes with Traits, Generics, and PhantomData
+//
+// This task demonstrates:
+// - Lifetime parameters in trait definitions and implementations
+// - Generic types with multiple lifetime parameters
+// - Using PhantomData to properly manage unused lifetime parameters
+// - Complex trait bounds with lifetimes in generic functions
+// - Combining lifetimes with associated types in trait implementations
+// - Lifetimes with closures and higher-order functions
+//
+// Key Learning: When working with traits and generics, lifetime parameters must be carefully declared and propagated through the entire type hierarchy. PhantomData helps the compiler track lifetimes that aren't directly used in field types but are semantically important to the struct's contract.
+
 use std::{collections::HashMap, marker::PhantomData};
 
 fn main() {

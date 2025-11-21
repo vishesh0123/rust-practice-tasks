@@ -1,3 +1,17 @@
+// Task: Iterator Methods for Data Processing
+//
+// This task demonstrates:
+// - Using filter(), map(), and sum() for aggregation
+// - Using find() to locate elements matching criteria
+// - Using all() and any() for conditional checks
+// - Using collect() to transform iterators into collections
+// - Using partition() to split data into two groups
+// - Using take(), skip(), and enumerate() for navigation
+// - Using chain() to combine multiple iterators
+// - Using fold() for complex accumulation patterns
+//
+// Key Learning: Iterator adapters and consumers provide a declarative, functional approach to data transformation that is both expressive and composable, replacing imperative loop-based code.
+
 use std::ops::Not;
 
 fn main() {

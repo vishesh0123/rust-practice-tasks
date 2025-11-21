@@ -1,3 +1,14 @@
+// Task: Advanced Lifetimes - Bounds, Static Lifetimes, and Trait Lifetimes
+//
+// This task demonstrates:
+// - Lifetime elision for single input and output references
+// - Lifetime bounds (outlives constraints) using 'b: 'a syntax
+// - Static lifetimes ('static) for string literals and constants
+// - Lifetimes in trait objects and generic constraints
+// - Complex lifetime relationships in nested structures and methods
+//
+// Key Learning: Lifetime bounds enforce that one lifetime must outlive another, preventing unsafe situations where returning a reference would outlive the borrowed data. Static lifetimes represent data that lives for the entire program duration.
+
 fn main() {
     let s1 = "hello";
     let s2 = "visheh!!";

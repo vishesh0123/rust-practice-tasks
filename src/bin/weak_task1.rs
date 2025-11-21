@@ -1,3 +1,13 @@
+// Task: Weak references for tree parent-child relationships
+//
+// This task demonstrates:
+// - Using Weak<T> to prevent circular reference cycles
+// - Parent-child relationships without ownership cycles
+// - Strong vs weak reference counts
+// - upgrade() to safely convert Weak to Rc
+//
+// Key Learning: Weak<T> creates non-owning references that don't prevent garbage collection. In a tree, children own their parents through Weak<T> while parents own their children through Rc<T>, preventing cycles while maintaining valid parent references when parents exist.
+
 use std::{
     cell::RefCell,
     rc::{Rc, Weak},

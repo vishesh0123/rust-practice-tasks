@@ -1,3 +1,14 @@
+// Task: Mutable References and Borrowing Rules
+//
+// This task demonstrates:
+// - How to create and use mutable references (&mut T)
+// - The exclusive mutability rule (only one mutable reference at a time)
+// - Reference lifetimes and when references are dropped
+// - Modifying borrowed data through mutable references
+// - Why multiple simultaneous mutable references are not allowed
+//
+// Key Learning: Mutable references grant exclusive access to data, ensuring data safety by preventing simultaneous mutations that could cause race conditions or undefined behavior.
+
 fn main() {
     let mut str = String::from("  hello world  ");
     // take_two_ref(&mut str, &mut str); this will fail to compile as we are creating two mutable ref at a same time

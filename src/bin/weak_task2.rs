@@ -1,3 +1,13 @@
+// Task: Doubly linked list using Weak references
+//
+// This task demonstrates:
+// - Using Weak<T> in bidirectional data structures
+// - Forward and backward traversal without cycles
+// - Preventing memory leaks in circular linked lists
+// - Upgrade pattern for safe access to weak pointers
+//
+// Key Learning: A doubly linked list requires both forward and backward pointers. Using Weak for one direction prevents circular ownership cycles while still allowing bidirectional traversal. When a node is dropped, it doesn't prevent other nodes from being cleaned up.
+
 use std::{
     cell::RefCell,
     fmt::Display,

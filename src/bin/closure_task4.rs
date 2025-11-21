@@ -1,3 +1,16 @@
+// Task: Custom Iterator Adapters with Closures
+//
+// This task demonstrates:
+// - Creating custom iterator adapters (map, inspect, take_while) that accept closures
+// - Implementing the Iterator trait to create composable iterator chains
+// - Using FnMut trait bounds for closures that adapt iterator values
+// - How closures are stored and called within custom iterator structs
+// - Chaining multiple custom iterator adapters together using trait methods
+// - Understanding order of operations: map then take_while produces different results than take_while then map
+//
+// Key Learning: Custom iterator adapters encapsulate closure logic into reusable components,
+// enabling lazy evaluation and composable, chainable transformations on data.
+
 use num_traits::ToPrimitive;
 
 fn main() {

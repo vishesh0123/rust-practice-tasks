@@ -1,5 +1,19 @@
 use std::collections::HashMap;
 
+// Task: Grade Tracker with HashMap Key-Value Storage
+//
+// This task demonstrates:
+// - Creating and initializing HashMap structures
+// - Using entry().or_insert() for conditional insertion without overwriting
+// - Retrieving values with get() and handling Option<T> returns
+// - Updating existing entries with insert()
+// - Removing entries from the HashMap
+// - Iterating over key-value pairs with references
+// - Calculating aggregates (average) over HashMap values
+// - Understanding ownership implications when adding String keys to HashMap
+//
+// Key Learning: HashMaps provide O(1) average-case lookup and allow safe insertion with or_insert() to avoid overwriting existing entries, while iteration provides access to borrowed references.
+
 fn main() {
     let mut gt = GradeTracker::new();
     gt.add_grade("Vishesh".to_string(), 5);

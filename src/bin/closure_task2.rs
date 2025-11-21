@@ -1,3 +1,16 @@
+// Task: Wrapping Closures in Structs with Different Trait Bounds
+//
+// This task demonstrates:
+// - How to store closures as struct fields using generic trait bounds
+// - Creating structs that hold Fn closures for stateless validators
+// - Creating structs that hold FnMut closures for stateful validators with mutable state
+// - Creating structs that hold FnOnce closures for one-time-use validators
+// - Using PhantomData to maintain generic type information without storing the actual type
+// - Implementing different method signatures (.validate() vs .validate_mut()) based on trait bounds
+//
+// Key Learning: By wrapping closures in structs with appropriate trait bounds, you can create
+// flexible, reusable validator patterns that enforce whether the closure can be called multiple times, mutates state, or consumes data.
+
 use std::marker::PhantomData;
 
 fn main() {

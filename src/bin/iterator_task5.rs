@@ -1,3 +1,17 @@
+// Task: Real-World Log Analysis with Iterators
+//
+// This task demonstrates:
+// - Parsing and filtering complex structured data using iterators
+// - Using filter_map() for safe data transformation
+// - Combining multiple filter stages for complex queries
+// - Using fold() for efficient aggregation and statistics calculation
+// - Working with HashMap operations through iterator methods
+// - Sorting and selecting top-N results with take()
+// - Grouping and counting with iterative reduction
+// - Building statistics from raw data through functional pipelines
+//
+// Key Learning: Iterators provide the foundation for clean, efficient log processing and analytics, transforming raw data into insights through composable functional transformations.
+
 use chrono::{DateTime, Utc};
 use std::fmt::Write as _;
 use std::{

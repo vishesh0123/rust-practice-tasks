@@ -1,3 +1,15 @@
+// Task: Grade Book Management with Mutable Vector Operations
+//
+// This task demonstrates:
+// - Creating and managing vectors of numeric types
+// - Using iter_mut() to get mutable references for in-place modifications
+// - Modifying vector elements through mutable iteration
+// - Calculating aggregates (sum, average, count) from vector data
+// - Understanding ownership and borrowing with mutable references
+// - Practical application: tracking grades with filtering and calculations
+//
+// Key Learning: Mutable iteration allows safe in-place modification of vector elements, while immutable iteration provides read-only access to values through references.
+
 fn main() {
     let vec = vec![85, 90, 78, 92, 88, 5, 8, 9, 6, 3, 0, 5, 6, 9, 4, 2, 1];
     let mut grade_book = GradeBook::new();

@@ -1,5 +1,19 @@
 use std::collections::HashMap;
 
+// Task: Word Counter with HashMap Frequency Analysis
+//
+// This task demonstrates:
+// - Using entry() API for pattern matching on HashMap entries
+// - Using or_insert() to set default values before modifying
+// - Accumulating counts with mutable references (*self.counts.entry(...) += 1)
+// - Parsing and splitting text into words
+// - Finding the most common element in a collection
+// - Filtering HashMap entries by value
+// - Using copied() and unwrap_or_default() for safe value retrieval
+// - Cloning values from HashMap for return values
+//
+// Key Learning: The entry() API enables efficient, ergonomic updates to HashMap values by returning a mutable handle that can be modified in-place or populated with default values.
+
 fn main() {
     let mut counter = WordCounter::new();
     counter.add_text("hello world wonderful world hello hello");

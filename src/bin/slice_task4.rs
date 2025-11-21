@@ -1,3 +1,16 @@
+// Task: String Slices with Lifetime Annotations and Struct Implementation
+//
+// This task demonstrates:
+// - Defining structs with borrowed string slice references
+// - Using lifetime parameters in struct definitions (&'a str)
+// - Implementing methods on structs with lifetime constraints
+// - Parsing text data and creating structured objects from slices
+// - Using string methods like split() and lines() on slices
+// - Chaining iterators to transform borrowed data
+// - Returning custom iterators from struct methods
+//
+// Key Learning: Lifetime parameters in struct definitions ensure that borrowed data remains valid for the entire lifetime of the struct, enabling efficient zero-copy parsing and data extraction from strings.
+
 fn main() {
     let csv_str = "mango,fruit,sweet\npapaya,fruit,sweetish\nladyfinger,vegitable,good";
     let parser = CsvParser::new(csv_str);

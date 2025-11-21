@@ -1,3 +1,14 @@
+// Task: Multiple Immutable References and Shared Borrowing
+//
+// This task demonstrates:
+// - Creating multiple immutable references to the same data
+// - How immutable borrowing allows concurrent read access
+// - The difference between mutable and immutable references
+// - Scope-based reference lifetime management
+// - When mutable operations can occur after immutable references are no longer used
+//
+// Key Learning: Multiple immutable references can exist simultaneously, allowing safe concurrent reads; mutable operations are only allowed when no immutable references are in scope.
+
 #[derive(Debug)]
 struct Document {
     content: String,

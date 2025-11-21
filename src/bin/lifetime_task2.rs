@@ -1,3 +1,14 @@
+// Task: Lifetimes in Structs and Methods
+//
+// This task demonstrates:
+// - Declaring lifetime parameters in struct definitions
+// - Multiple struct fields with the same lifetime
+// - Lifetime constraints in method implementations
+// - Methods that return types with lifetime parameters
+// - Using different lifetimes for different struct fields
+//
+// Key Learning: Structs that contain references must declare lifetime parameters to specify how long the borrowed data must remain valid. When a struct borrows data, that data must outlive any instance of the struct that holds references to it.
+
 fn main() {
     let book1 = Book::new("Healthy habits", "Vishesh", 500);
     println!("Info: {}", book1.get_info());

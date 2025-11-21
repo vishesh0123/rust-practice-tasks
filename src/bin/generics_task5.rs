@@ -1,3 +1,15 @@
+// Task: Generic Data Structure with Iterator and Transformation Methods
+//
+// This task demonstrates:
+// - Generic struct as a container (Stack<T>)
+// - Generic trait bounds requiring Debug for display
+// - Generic methods with their own type parameters (map_stack, filter_stack)
+// - Custom iterator implementation returning impl Iterator
+// - Applying functional transformations (map and filter) to generic collections
+// - Ownership and lifetimes with generic collections
+//
+// Key Learning: Generic containers can provide powerful transformation methods while maintaining type safety, and impl Iterator allows returning complex iterator types without naming them explicitly.
+
 use std::fmt::Debug;
 
 fn main() {

@@ -1,3 +1,16 @@
+// Task: Safe Unicode String Slicing and Iteration
+//
+// This task demonstrates:
+// - The challenges of indexing strings at byte boundaries vs character boundaries
+// - Safely extracting the first n characters from a string
+// - Implementing safe substring extraction by character indices
+// - Splitting strings at specific characters
+// - Truncating strings to a maximum byte length while respecting character boundaries
+// - Handling multi-byte UTF-8 characters (non-ASCII text like Cyrillic)
+// - Why direct byte slicing with string indexing can panic on non-ASCII text
+//
+// Key Learning: String slicing by byte index is error-prone for Unicode; using character-based operations with proper boundary checking ensures safe manipulation of multi-byte UTF-8 strings.
+
 fn main() {
     // let s = String::from("Здравствуйте");
     // let slice = &s[0..1];  // ❌ Panic: not on char boundary

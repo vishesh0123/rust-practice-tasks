@@ -1,3 +1,15 @@
+// Task: Custom Error Types with From Trait for Error Conversion
+//
+// This task demonstrates:
+// - Creating custom error enums that wrap multiple error types
+// - Implementing the From trait for automatic error conversion
+// - Using the ? operator with custom error types
+// - Combining I/O errors, parsing errors, and validation errors
+// - Providing a unified error interface through the Display trait
+//
+// Key Learning: By implementing From<E> for your custom error type, you enable automatic
+// conversion of underlying errors with the ? operator, making error handling cleaner and more composable.
+
 use std::{fmt::Display, fs::File, io::Read, num::ParseIntError};
 
 fn main() -> Result<(), FileProcessError> {

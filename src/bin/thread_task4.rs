@@ -1,3 +1,15 @@
+// Task: Simple Thread Pool Implementation
+//
+// This task demonstrates:
+// - Implementing a custom thread pool structure
+// - Using JoinHandle to manage worker threads
+// - Executing closures on worker threads through execute()
+// - Joining all threads with join_all() to wait for completion
+// - Comparing performance: thread pool vs sequential execution
+// - Understanding how thread reuse improves efficiency
+//
+// Key Learning: A thread pool provides a reusable pool of worker threads that can execute tasks concurrently, avoiding the overhead of creating new threads for each job while simplifying concurrent execution compared to manual thread management.
+
 use std::{
     thread::{self, JoinHandle},
     time::{Duration, Instant},

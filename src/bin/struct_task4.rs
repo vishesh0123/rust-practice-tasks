@@ -1,3 +1,14 @@
+// Task: Builder Pattern with Fluent Interface
+//
+// This task demonstrates:
+// - Implementing the builder pattern for complex struct initialization
+// - Using Option<T> types for optional fields
+// - Method chaining through fluent interface (returning Self)
+// - Validation logic in the build() method
+// - Default values for optional fields that weren't explicitly set
+//
+// Key Learning: The builder pattern with fluent interface allows you to create complex structs with optional fields in a readable and flexible way. Methods return `Self` to enable method chaining while validation ensures all required fields are set before construction.
+
 fn main() {
     let builder = ServerBuilder::new();
     let server1 = builder

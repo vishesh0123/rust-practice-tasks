@@ -1,3 +1,15 @@
+// Task: Shared Mutable State with Mutex and Arc
+//
+// This task demonstrates:
+// - Using Mutex to protect shared mutable state in threads
+// - Combining Arc and Mutex for thread-safe shared access
+// - Lock scope management and automatic lock release
+// - Comparing Arc<Mutex<T>> approach vs MPSC channel approach for shared state
+// - Performance implications of lock contention when holding locks during operations
+// - Timing analysis of different synchronization approaches
+//
+// Key Learning: Arc<Mutex<T>> allows safe mutable access across threads, but holding locks while performing work causes contention. Channels often provide better performance when moving data between threads rather than sharing mutable state.
+
 use std::{
     sync::{Arc, Mutex, mpsc},
     thread,

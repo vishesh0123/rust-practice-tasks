@@ -1,3 +1,16 @@
+// Task: Build an immutable MessageQueue demonstrating ownership transfer and Drop order
+//
+// This task explores:
+// - Immutable data structures that return new instances instead of mutating
+// - How ownership transfer works with chained method calls
+// - The order in which Drop is called for nested and sequential values
+// - Cloning for creating new instances while consuming old ones
+// - Tracking when values are dropped through the Drop trait
+//
+// Key Learning: Observing drop order helps understand Rust's ownership system.
+// Each method call consumes self and returns a new instance, causing the old
+// instance to be dropped immediately.
+
 #[derive(Clone, Debug)]
 struct Message {
     id: u32,

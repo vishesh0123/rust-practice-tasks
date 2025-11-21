@@ -1,3 +1,15 @@
+// Task: Message Passing with MPSC Channels
+//
+// This task demonstrates:
+// - Creating MPSC (Multi-Producer, Single-Consumer) channels for thread communication
+// - Sending messages between threads with tx.send()
+// - Receiving messages from channels with iterator pattern (for msg in rx)
+// - Cloning transmitters to enable multiple producer threads
+// - Understanding ownership transfer during send operations
+// - Properly dropping transmitter to signal channel closure
+//
+// Key Learning: MPSC channels provide a safe mechanism for thread communication where multiple threads can send messages to a single receiver without shared mutable state. Dropping all transmitters signals channel closure and ends the receiver loop.
+
 use std::{sync::mpsc, thread, time::Duration};
 
 fn main() {

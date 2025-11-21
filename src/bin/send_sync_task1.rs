@@ -1,3 +1,16 @@
+// Task: Understanding Send and Sync Traits
+//
+// This task demonstrates:
+// - Why Rc (Reference Counting) is not Send-safe in multithreaded contexts
+// - Why RefCell allows interior mutability but is not thread-safe (Send)
+// - Arc as the thread-safe alternative to Rc
+// - Mutex as the thread-safe alternative to RefCell
+// - Creating custom types with Send but not Sync using PhantomData<Cell<>>
+// - Marker traits and their role in enforcing thread-safety at compile time
+// - Testing types with Send/Sync trait bounds
+//
+// Key Learning: Send and Sync traits enforce thread-safety constraints at compile time. Rc and RefCell are not thread-safe because their internal counters/state can be accessed concurrently; Arc and Mutex solve this with atomic operations and locks.
+
 use std::{
     cell::{Cell, RefCell},
     marker::PhantomData,

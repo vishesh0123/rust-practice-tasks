@@ -1,3 +1,16 @@
+// Task: Advanced Generics with Trait Objects and Generic Functions
+//
+// This task demonstrates:
+// - Generic struct for building queries (QueryBuilder<T>)
+// - Trait objects (Box<dyn Fn>) for storing closures of different types
+// - Generic lifetime parameters in methods ('a)
+// - Generic free functions with trait bounds (find_max<T>)
+// - Builder pattern combined with generics
+// - Method chaining for fluent API design
+// - Mixing trait objects with generic type parameters
+//
+// Key Learning: Trait objects enable storing different concrete implementations behind a common interface, and when combined with generics, they provide a powerful way to create flexible, extensible systems like query builders that work with any type.
+
 use std::ops::Not;
 
 fn main() {

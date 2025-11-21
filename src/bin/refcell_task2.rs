@@ -1,3 +1,13 @@
+// Task: Combining Rc and RefCell for shared mutable data
+//
+// This task demonstrates:
+// - Combining Rc<T> and RefCell<T> for shared mutable ownership
+// - Multiple mutable references to the same data
+// - Interior mutability in shared data structures
+// - Observing mutations across different owners
+//
+// Key Learning: Rc<RefCell<T>> allows multiple owners to mutate shared data without requiring mutable references. The Rc handles shared ownership while RefCell enables interior mutability, though borrowing rules are checked at runtime.
+
 use std::{cell::RefCell, rc::Rc};
 
 fn main() {

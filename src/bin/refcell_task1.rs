@@ -1,3 +1,13 @@
+// Task: RefCell for interior mutability in testing
+//
+// This task demonstrates:
+// - Interior mutability with RefCell
+// - Using RefCell to mutate data without &mut
+// - Mock objects in tests with RefCell
+// - borrow() and borrow_mut() for runtime borrow checking
+//
+// Key Learning: RefCell<T> provides interior mutability, allowing mutation through an immutable reference. It enforces borrowing rules at runtime rather than compile time, enabling patterns like mutable state in immutable structs or mock objects in tests.
+
 use std::cell::RefCell;
 
 fn main() {}

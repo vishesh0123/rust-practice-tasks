@@ -1,3 +1,13 @@
+// Task: Concurrent vs Sequential Thread Execution
+//
+// This task demonstrates:
+// - Creating multiple threads with thread::spawn
+// - Collecting and joining threads using handles
+// - Comparing execution time between concurrent and sequential thread execution
+// - Understanding how concurrent execution reduces total runtime
+//
+// Key Learning: Spawning multiple threads concurrently and collecting their handles allows parallel execution, significantly reducing total execution time compared to running tasks sequentially.
+
 use std::{
     thread,
     time::{Duration, Instant},

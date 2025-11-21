@@ -1,3 +1,13 @@
+// Task: Reference counting with Rc for shared graph ownership
+//
+// This task demonstrates:
+// - Using Rc<T> for multiple ownership in single-threaded code
+// - Reference counting with strong_count tracking
+// - Building graph structures with shared nodes
+// - Automatic memory cleanup when ref count reaches zero
+//
+// Key Learning: Rc<T> enables multiple owners of the same data within a single thread. Reference counts increase with Rc::clone() and decrease when values are dropped, allowing shared ownership without garbage collection.
+
 use std::{fmt::Display, rc::Rc};
 
 fn main() {

@@ -1,3 +1,15 @@
+// Task: Complex Struct Composition with Collection Management
+//
+// This task demonstrates:
+// - Composing structs with nested data (Order contains OrderItems)
+// - Managing vectors of structs within methods
+// - Cloning values to work with ownership constraints
+// - Implementing complex business logic with multiple state changes
+// - Using Result<T, E> for fallible operations
+// - Iterating and mutating collections within methods
+//
+// Key Learning: Complex applications often use struct composition to model real-world entities with relationships. Managing nested collections and understanding when to clone data are important for building larger Rust applications with proper ownership semantics.
+
 use std::ops::Not;
 
 fn main() {

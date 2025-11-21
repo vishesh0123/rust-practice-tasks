@@ -1,3 +1,13 @@
+// Task: Circular reference and memory leak with Rc and RefCell
+//
+// This task demonstrates:
+// - Creating circular references unintentionally
+// - Reference cycle memory leaks
+// - Using RefCell with Rc for interior mutability
+// - Why Weak references are needed to prevent cycles
+//
+// Key Learning: Circular references with Rc cause memory leaks because reference counts never reach zero. Node A references B and B references A, so both persist indefinitely even when no longer needed. Weak references solve this by not contributing to the reference count.
+
 use std::{cell::RefCell, fmt::Debug, rc::Rc};
 
 fn main() {

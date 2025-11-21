@@ -1,3 +1,14 @@
+// Task: Multiple Trait Bounds and Trait Composition
+//
+// This task demonstrates:
+// - Implementing multiple traits for a single type (Product and Package both implement Measurable, Identifiable, and Loggable)
+// - Using multiple trait bounds in generic functions (T: Trait1 + Trait2 + Trait3)
+// - Using where clause syntax for complex trait bounds
+// - Generic functions with multiple type parameters having different trait bounds
+// - Default trait implementations that can be selectively overridden
+//
+// Key Learning: Traits can be combined to require multiple behaviors in a single type, and the 'where' clause provides readable syntax for expressing complex trait constraints. Multiple trait bounds compose constraints effectively for flexible polymorphic code.
+
 use std::{cmp::Ordering, f64::NAN};
 
 fn main() {

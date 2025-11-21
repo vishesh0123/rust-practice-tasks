@@ -1,3 +1,17 @@
+// Task: Mutable Slices and In-Place Array Manipulations
+//
+// This task demonstrates:
+// - Creating mutable slices with &mut [T] syntax
+// - Modifying slice elements directly in memory
+// - Implementing in-place reversal by swapping elements
+// - Using get_mut() to safely modify elements
+// - Partitioning slices around a pivot value
+// - Rotating slice elements left by a specified amount
+// - Chunking slices for batch processing (summation)
+// - Memory efficiency through in-place modifications
+//
+// Key Learning: Mutable slices allow efficient in-place transformations of data without copying, enabling algorithms like reversal, rotation, and partitioning to operate directly on collections with minimal memory overhead.
+
 use std::ops::Sub;
 
 fn main() {

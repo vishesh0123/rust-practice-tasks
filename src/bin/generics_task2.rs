@@ -1,3 +1,14 @@
+// Task: Trait Bounds and Generic Implementation Constraints
+//
+// This task demonstrates:
+// - Generic struct with single type parameter (Pair<T>)
+// - Using trait bounds (Display + PartialOrd) to constrain generic types
+// - Implementing different traits for the same generic struct
+// - Separating implementations based on trait requirements
+// - Method availability controlled by trait bounds
+//
+// Key Learning: Trait bounds allow us to write generic code that works with any type satisfying specific requirements, providing flexibility while ensuring type safety and specific capabilities.
+
 use std::{cmp::Ordering, fmt::Display};
 
 fn main() {

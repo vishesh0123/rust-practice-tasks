@@ -1,3 +1,15 @@
+// Task: Database Records with Nested Vectors and Enums
+//
+// This task demonstrates:
+// - Using nested vectors (Vec<Vec<T>>) to represent 2D data structures
+// - Working with enums to store heterogeneous data (multiple types in same collection)
+// - Accessing and validating nested vector elements safely with get()
+// - Pattern matching with enums to process different data types
+// - Building more complex data structures combining collections and algebraic types
+// - Practical application: simulating a database table with typed columns
+//
+// Key Learning: Nested collections combined with enums enable modeling complex, type-safe data structures like databases where each cell can hold different types of values.
+
 fn main() {
     let mut db = Database::new();
     let v1 = vec![

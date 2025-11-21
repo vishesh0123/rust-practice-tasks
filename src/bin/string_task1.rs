@@ -1,3 +1,16 @@
+// Task: Text Buffer Operations with String Ownership and Moving
+//
+// This task demonstrates:
+// - Creating and mutating String objects
+// - Using push_str() to append string slices to strings
+// - Using push() to append single characters to strings
+// - Replacing substrings within strings
+// - Understanding ownership and move semantics with string concatenation (+)
+// - Using the format! macro for non-consuming string concatenation
+// - The difference between move (ownership transfer) and borrowing in string operations
+//
+// Key Learning: Strings are owned heap-allocated collections where the + operator consumes the left operand but not the right (borrowed), while format! macro allows borrowing both operands without consuming them.
+
 fn main() {
     let mut buff = TextBuffer::new();
     buff.append_char('a');

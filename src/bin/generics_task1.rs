@@ -1,3 +1,14 @@
+// Task: Generic Container with Map Transformation
+//
+// This task demonstrates:
+// - Generic struct definition (Container<T>)
+// - Implementing methods for generic types
+// - Using generic method parameters with trait bounds
+// - Transforming generic values with map() using closures (FnOnce)
+// - Converting types using generics (T -> U transformation)
+//
+// Key Learning: Generics enable writing flexible, reusable code that can work with any type while maintaining type safety through the compiler.
+
 fn main() {
     let mut c = Container::new(42);
     println!("c is {}", c.get());

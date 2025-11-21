@@ -1,3 +1,16 @@
+// Task: Unicode and UTF-8 String Analysis
+//
+// This task demonstrates:
+// - Understanding the difference between characters and bytes in UTF-8 strings
+// - Using chars() iterator to work with Unicode characters
+// - Using bytes() iterator to access raw byte representation
+// - Distinguishing character count (grapheme) from byte count for Unicode strings
+// - Iterating over words in a string
+// - Searching for characters within strings
+// - Working with multi-language text (Latin, Cyrillic, Devanagari, Chinese)
+//
+// Key Learning: Rust strings are UTF-8 encoded, so character count and byte count differ for non-ASCII text; using chars() or bytes() iterators is essential for safe string manipulation across languages.
+
 fn main() {
     let s1 = TextAnalyzer::new("Hello World".to_string());
     let s2 = TextAnalyzer::new("Здравствуйте".to_string());

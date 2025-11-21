@@ -1,3 +1,14 @@
+// Task: BankAccount Struct with Ownership and Result Type Handling
+//
+// This task demonstrates:
+// - Implementing different method types: mutable self, immutable self, and consuming self
+// - Using Result<T, E> for error handling in methods
+// - Ownership and moving values (consuming self methods)
+// - State management with boolean flags
+// - Validating operations based on object state
+//
+// Key Learning: Rust's ownership system ensures safety through method signatures. Methods that take `&self` don't consume the value, methods with `&mut self` can modify state, and methods with `self` consume the value. Result types provide explicit error handling instead of exceptions.
+
 use std::ops::Not;
 
 fn main() {

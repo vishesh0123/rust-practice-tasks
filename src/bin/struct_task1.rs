@@ -1,3 +1,14 @@
+// Task: Product Struct with Methods and Struct Update Syntax
+//
+// This task demonstrates:
+// - Defining structs with multiple fields of different types
+// - Associated functions (constructor pattern) for struct initialization
+// - Instance methods with mutable and immutable self references
+// - Struct update syntax (..) to copy fields from another instance
+// - Deriving and using the Debug trait
+//
+// Key Learning: Structs are used to group related data together, and associated functions/methods provide behavior for that data. The struct update syntax allows you to create new instances by reusing fields from existing ones.
+
 use std::ops::Sub;
 
 fn main() {

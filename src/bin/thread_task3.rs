@@ -1,3 +1,15 @@
+// Task: Parallel Data Processing with Multiple Threads
+//
+// This task demonstrates:
+// - Dividing data into chunks and processing them in parallel threads
+// - Using thread handles and join() to collect results from worker threads
+// - Handling thread panics with Result type from join()
+// - Parallel sum computation across thread results
+// - Parallel max-finding across thread results
+// - Comparing parallel vs sequential processing approaches
+//
+// Key Learning: Distributing computational work across multiple threads using data partitioning can improve performance, while join() allows safe collection of results and panic detection.
+
 use std::thread;
 
 fn main() {

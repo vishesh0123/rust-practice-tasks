@@ -1,3 +1,14 @@
+// Task: String Slicing and Text Parsing
+//
+// This task demonstrates:
+// - String slicing with indexing syntax [start..end]
+// - Using find() and rfind() to locate characters in strings
+// - Extracting string slices between specific positions
+// - Parsing structured text (HTTP requests and file paths)
+// - Working with lifetime annotations for borrowed string data
+//
+// Key Learning: String slices allow you to reference portions of a string without copying data, and combined with find() methods, you can parse and extract meaningful information from text.
+
 use std::ops::Add;
 
 fn main() {

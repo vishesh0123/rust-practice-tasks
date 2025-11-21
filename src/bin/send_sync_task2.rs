@@ -1,3 +1,17 @@
+// Task: Thread-Safe Generic Cache Implementation
+//
+// This task demonstrates:
+// - Implementing a generic, thread-safe cache using Arc<Mutex<HashMap<>>>
+// - Trait bounds for Send and Sync on generic types to ensure thread safety
+// - Returning Arc<Self> from constructors for shared ownership
+// - Multiple threads reading and writing to shared cache concurrently
+// - Handling missing keys with Option types
+// - Data cloning requirements for values shared across threads
+// - Why Rc would not work in multithreaded context vs Arc
+// - Using Arc::clone to increment reference counts
+//
+// Key Learning: Generic thread-safe data structures require Send + Sync bounds on type parameters and use Arc<Mutex<>> to safely share mutable collections across threads while enforcing thread-safety at compile time.
+
 use std::{
     collections::HashMap,
     hash::Hash,

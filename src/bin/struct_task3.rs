@@ -1,3 +1,14 @@
+// Task: Tuple Structs and Mathematical Operations
+//
+// This task demonstrates:
+// - Defining and using tuple structs (struct with unnamed fields)
+// - Implementing multiple independent structs with their own impl blocks
+// - Associated functions for creating instances (constructors and factory methods)
+// - Methods that operate on struct data (magnitude, dot product, color mixing)
+// - Accessing tuple struct fields by index within methods
+//
+// Key Learning: Tuple structs are a lightweight way to group data when field names aren't necessary. Each struct can have its own impl block with methods that encapsulate behavior specific to that data type.
+
 use num_traits::Pow;
 
 fn main() {

@@ -1,3 +1,15 @@
+// Task: Custom Generic Enum and Functional Methods
+//
+// This task demonstrates:
+// - Generic enum definition with two type parameters (Outcome<T, E>)
+// - Implementing multiple methods on generic enums
+// - Functional programming with map() for result transformation
+// - Functional programming with and_then() for chaining operations
+// - Error handling with generic error types
+// - Method chaining patterns for elegant control flow
+//
+// Key Learning: Generic enums enable flexible error handling and result types, while functional methods like map() and and_then() allow elegant composition of operations that may succeed or fail.
+
 fn main() {
     let outcome = Outcome::Success::<i32, String>(10)
         .map(|res| res * 2)

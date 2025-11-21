@@ -1,5 +1,20 @@
 use std::collections::HashMap;
 
+// Task: Company Organization with Nested HashMap and Vector
+//
+// This task demonstrates:
+// - Creating nested data structures: HashMap<String, Vec<T>>
+// - Using or_insert() to initialize Vec entries before pushing
+// - Querying nested collections safely with get()
+// - Organizing data hierarchically (departments containing employees)
+// - Calculating statistics across nested structures (average salary by department)
+// - Listing all keys from a HashMap
+// - Removing entire nested collections (departments)
+// - Counting elements across multiple collections
+// - Using Option<T> for safe nested data access
+//
+// Key Learning: Nested collections like HashMap<K, Vec<V>> are powerful for organizing hierarchical data, combining fast key lookup with ordered value sequences, and the entry API makes initialization of empty collections ergonomic.
+
 fn main() {
     let e1 = Employee {
         name: "Sally".to_string(),

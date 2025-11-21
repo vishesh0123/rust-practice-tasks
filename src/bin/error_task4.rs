@@ -1,3 +1,15 @@
+// Task: Type-Safe Validation Through Phantom Types and Invariant Guarantees
+//
+// This task demonstrates:
+// - Using private fields to enforce construction through validated functions
+// - Panic-based validation in constructors (not recommended for most cases)
+// - Creating types that encode invariants (e.g., NonZeroU32, valid Temperatures)
+// - Leveraging the type system to prevent invalid states at compile time
+// - How private fields and public constructors ensure all values are validated
+//
+// Key Learning: By making fields private and only exposing validated constructors,
+// you can use the type system to guarantee properties at runtime. This prevents invalid states from existing in your program.
+
 #[derive(Debug, Copy, Clone, PartialEq)]
 pub struct Temperature {
     celsius: f64, // Private field ensures all instances are constructed via our checks

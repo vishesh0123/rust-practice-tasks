@@ -1,3 +1,15 @@
+// Task: Error Propagation with the ? Operator
+//
+// This task demonstrates:
+// - Using the ? operator to propagate errors up the call stack
+// - Returning Result types from main() function
+// - Working with dyn std::error::Error trait objects
+// - Chaining multiple fallible operations
+// - Error conversion with the ? operator
+//
+// Key Learning: The ? operator is syntactic sugar for error propagation. When ? encounters
+// an Err, it immediately returns that error from the current function, avoiding nested match expressions.
+
 use std::{
     fs::File,
     io::{BufRead, BufReader},

@@ -1,3 +1,13 @@
+// Task: Custom smart pointer with deref tracking
+//
+// This task demonstrates:
+// - Tracking dereference count with unsafe pointers
+// - Implementing Deref for custom types
+// - Interior mutability patterns with raw pointers
+// - Cache invalidation and refresh operations
+//
+// Key Learning: Smart pointers can track usage patterns like dereference counts using raw pointers, allowing them to collect telemetry about how often data is accessed without requiring mutable references.
+
 use std::{fmt::Debug, ops::Deref};
 
 fn main() {

@@ -1,3 +1,15 @@
+// Task: Shopping Cart Management with Vectors
+//
+// This task demonstrates:
+// - Creating and initializing vectors using Vec::new()
+// - Using push() to add elements to vectors
+// - Accessing vector elements via indexing and the get() method
+// - Iterating over vectors with references
+// - Using pop() to remove and retrieve the last element
+// - Comparing safe (get) vs unsafe (indexing) access patterns
+//
+// Key Learning: Vectors are mutable collections that support both indexed access and safe retrieval via get(), which returns Option<T> to handle out-of-bounds cases gracefully.
+
 fn main() {
     let mut cart = ShoppingCart::new();
     cart.add_item("mango".to_string(), 5.0);

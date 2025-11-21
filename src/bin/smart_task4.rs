@@ -1,3 +1,13 @@
+// Task: Manual reference counting implementation
+//
+// This task demonstrates:
+// - Implementing reference counting manually with raw pointers
+// - Managing reference counts in Drop trait
+// - Manual memory management and deallocation
+// - Unsafe code for low-level pointer manipulation
+//
+// Key Learning: Reference counting allows multiple owners to share the same data. This manual implementation shows how reference counts are incremented on clone and decremented on drop, with actual deallocation only when the count reaches zero.
+
 use std::{fmt::Debug, ops::Deref};
 
 fn main() {

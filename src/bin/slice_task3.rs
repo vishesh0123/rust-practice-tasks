@@ -1,3 +1,15 @@
+// Task: String Slices, Lifetime Annotations, and Text Extraction
+//
+// This task demonstrates:
+// - Working with string slices and immutable borrowing
+// - Explicit lifetime annotations (&'a str) in function signatures
+// - Extracting substrings between delimiters using find() and rfind()
+// - Splitting strings and collecting results into vectors
+// - Preserving string references across function calls
+// - The relationship between string slices and function return values
+//
+// Key Learning: Lifetime annotations ensure that string slice references remain valid for as long as they're needed, preventing use-after-free errors and allowing safe sharing of borrowed data.
+
 use std::ops::Add;
 
 fn main() {

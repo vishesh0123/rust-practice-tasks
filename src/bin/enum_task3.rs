@@ -1,3 +1,16 @@
+// Task: Enum Variants with Named and Tuple Fields
+//
+// This task demonstrates:
+// - Unit variants (variants with no data)
+// - Tuple variants (variants with unnamed fields)
+// - Struct variants (variants with named fields)
+// - Deriving Debug trait for enum values
+// - Pattern matching with named fields in match expressions
+// - Filtering and counting specific enum variants
+// - Underscore patterns to ignore unwanted values
+//
+// Key Learning: Enums can have variants with different structures (unit, tuple, or struct-like), allowing you to store different types and amounts of data while maintaining type safety and exhaustive pattern matching.
+
 fn main() {
     let mut logger = Logger::new();
     logger.log(Event::Quit);

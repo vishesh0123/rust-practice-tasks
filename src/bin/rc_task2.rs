@@ -1,3 +1,13 @@
+// Task: Linked list with shared Rc ownership
+//
+// This task demonstrates:
+// - Building linked lists with Rc<T>
+// - Sharing the tail of a linked list across multiple lists
+// - Tracking reference counts in linked structures
+// - Length calculations in shared data structures
+//
+// Key Learning: Rc<T> allows multiple lists to share the same tail structure, reducing memory usage. When a list is cloned, Rc automatically increments the reference count rather than cloning the entire list.
+
 use crate::List::{Cons, Nil};
 use std::{fmt::Display, rc::Rc};
 

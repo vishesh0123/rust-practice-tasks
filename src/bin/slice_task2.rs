@@ -1,3 +1,15 @@
+// Task: Slice Operations and Sliding Window Algorithm
+//
+// This task demonstrates:
+// - Creating slices from vectors using range syntax [start..end]
+// - Iterating over slice elements
+// - Finding maximum values in slices with error handling
+// - Summing elements within a slice
+// - Implementing sliding window pattern for data processing
+// - Using Option types to handle edge cases
+//
+// Key Learning: Slices enable efficient data processing by allowing functions to work with portions of collections, and the sliding window pattern shows how to combine slices for complex data analysis tasks.
+
 use std::ops::{Add, Sub};
 
 fn main() {

@@ -1,3 +1,13 @@
+// Task: Resource cache with Rc for shared ownership
+//
+// This task demonstrates:
+// - Using Rc<T> in HashMap for shared resource management
+// - Efficient resource sharing without duplication
+// - Reference counting in cache patterns
+// - Automatic cleanup when resources are no longer referenced
+//
+// Key Learning: Rc enables multiple parts of an application to share expensive resources like textures and sounds without duplicating them. The cache pattern with Rc allows efficient resource management where items are dropped automatically when no longer needed.
+
 use std::{collections::HashMap, rc::Rc};
 
 fn main() {

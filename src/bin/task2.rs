@@ -1,3 +1,16 @@
+// Task: Implement a FileHandle with Drop trait to understand RAII and automatic cleanup
+//
+// This task demonstrates:
+// - The Drop trait for automatic resource cleanup
+// - How scope affects when Drop is called
+// - The difference between methods that consume self vs borrow &self or &mut self
+// - RAII (Resource Acquisition Is Initialization) pattern in Rust
+// - How moving a value affects when Drop is called
+//
+// Key Learning: The Drop trait provides deterministic cleanup of resources when they
+// go out of scope. Understanding when drop() is called based on scope and ownership
+// is crucial for managing resources properly.
+
 #[derive(Debug)]
 struct FileHandle {
     filename: String,

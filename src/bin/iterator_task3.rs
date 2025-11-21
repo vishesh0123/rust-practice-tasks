@@ -1,3 +1,17 @@
+// Task: Advanced Iterator Techniques with Real-World Data
+//
+// This task demonstrates:
+// - Multi-stage filtering with chained filter() calls
+// - Using filter_map() to combine filtering and mapping
+// - Using fold() to build collections from iterators
+// - Capturing closures that reference external variables
+// - Using flat_map() for nested iteration flattening
+// - Using zip() and windows() for pairwise processing
+// - Using sorted_by() with custom comparators
+// - Using external iterator combinators (itertools crate)
+//
+// Key Learning: Advanced iterator patterns enable complex data transformations and analysis while maintaining functional purity and enabling the Rust compiler to generate efficient code through lazy evaluation.
+
 use itertools::Itertools;
 use std::collections::{HashMap, HashSet};
 

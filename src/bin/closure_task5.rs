@@ -1,5 +1,15 @@
-
-
+// Task: Builder Pattern with Boxed Closures
+//
+// This task demonstrates:
+// - Using the builder pattern with method chaining for flexible object construction
+// - Storing closures in Box<dyn FnOnce(...)> for dynamic, type-erased closure storage
+// - Understanding why Box is necessary when closure types can't be statically inferred
+// - Using FnOnce closures for configuration and transformation operations
+// - Applying closures conditionally only if they were provided during builder setup
+// - Creating reusable closure variables that can be passed to multiple builder instances
+//
+// Key Learning: Boxing closures as trait objects enables flexible builder patterns where
+// different types of closures can be stored without requiring complex generic parameters.
 
 fn main() {
     // Basic usage

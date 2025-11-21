@@ -1,3 +1,14 @@
+// Task: Multiple Lifetime Parameters and Lifetime Elision
+//
+// This task demonstrates:
+// - Basic lifetime annotations with multiple parameters
+// - When lifetimes must be explicitly declared
+// - Lifetime elision rules (when compiler can infer lifetimes automatically)
+// - The difference between independent lifetimes and shared lifetimes
+// - How the compiler prevents dangling references
+//
+// Key Learning: When a function returns a reference, the compiler must know which input parameter the output borrows from. If multiple inputs could be borrowed, you must explicitly annotate lifetimes to specify the relationship, allowing the compiler to enforce that the return value remains valid.
+
 use std::cmp::Ordering;
 
 fn main() {

@@ -1,3 +1,13 @@
+// Task: Custom Iterator with Step Support
+//
+// This task demonstrates:
+// - Implementing the Iterator trait for custom types
+// - Creating a custom range iterator that supports custom step sizes
+// - Handling both forward and backward iteration
+// - Chaining iterator methods like map() and sum()
+//
+// Key Learning: Custom iterators let you create domain-specific iteration patterns that integrate seamlessly with Rust's iterator ecosystem, enabling functional programming styles for your own types.
+
 fn main() {
     // Forward iteration with step
     let range = StepRange::new(0, 10, 3);

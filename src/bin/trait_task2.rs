@@ -1,3 +1,14 @@
+// Task: Generic Trait Bounds and Polymorphic Functions
+//
+// This task demonstrates:
+// - Using trait bounds with generic type parameters (T: Summarizable)
+// - Alternative syntax using impl Trait for function parameters
+// - Defining functions that work with any type implementing a trait
+// - Working with slices of generic types that implement a trait
+// - Trait methods that use other trait methods (full_summary calls author and summarize)
+//
+// Key Learning: Generic trait bounds allow you to write flexible, reusable functions that work with any type implementing a specific trait, enabling polymorphism through compile-time monomorphization. Both <T: Trait> and impl Trait syntax are powerful for abstracting over concrete types.
+
 use std::cmp::Ordering;
 
 fn main() {

@@ -1,3 +1,13 @@
+// Task: Basic Trait Implementation and Default Methods
+//
+// This task demonstrates:
+// - Defining a simple trait with required and default methods
+// - Implementing the same trait for multiple types (Circle, Rectangle, Triangle)
+// - Method overriding: some types override default methods while others inherit them
+// - Calling trait methods polymorphically on different concrete types
+//
+// Key Learning: Traits allow you to define shared behavior that multiple types can implement, providing a contract that each type must fulfill. Default method implementations in traits reduce code duplication when types need the same behavior.
+
 fn main() {
     let circle = Circle { radius: 5.0 };
     let rectangle = Rectangle {

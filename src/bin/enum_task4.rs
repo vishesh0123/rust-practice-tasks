@@ -1,3 +1,15 @@
+// Task: Pattern Matching with if let and let else
+//
+// This task demonstrates:
+// - The if let pattern for matching a single variant concisely
+// - The let else pattern for early returns and guard clauses
+// - Pattern matching with guards (if conditions)
+// - Different approaches to destructuring enum variants
+// - Error handling with Result<T, E>
+// - Converting between enum types and primitives
+//
+// Key Learning: if let and let else provide ergonomic alternatives to match expressions when you need to handle specific patterns, improving code readability for common cases.
+
 fn main() {
     //  - Create instances of all variants
     // - Test each function

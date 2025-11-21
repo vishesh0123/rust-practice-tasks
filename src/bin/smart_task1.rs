@@ -1,3 +1,13 @@
+// Task: Binary Search Tree using Box smart pointer
+//
+// This task demonstrates:
+// - Using Box<T> for heap allocation
+// - Recursive data structures with owned pointers
+// - Ownership and memory management with Box
+// - Implementing generic types with Box
+//
+// Key Learning: Box<T> is used to allocate values on the heap and enables recursive data structures like trees by explicitly managing ownership. It automatically deallocates memory when dropped.
+
 fn main() {
     let mut tree = BinaryTree::<i32>::new();
     let a = [5, 3, 7, 1, 9];

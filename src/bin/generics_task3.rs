@@ -1,3 +1,15 @@
+// Task: Multiple Generic Parameters and Specialized Implementations
+//
+// This task demonstrates:
+// - Generic struct with multiple type parameters (Rectangle<T, U>)
+// - Using trait bounds with multiple generic parameters
+// - Type conversion with Into trait for generic types
+// - Specialized implementations for specific type combinations
+// - Custom trait definition for constraint reusability
+// - Generic methods with their own type parameters
+//
+// Key Learning: Rust allows multiple generic parameters and specialized implementations that apply only when certain type conditions are met, enabling both flexible and precise type-level programming.
+
 use std::cmp::Ordering;
 
 fn main() {
