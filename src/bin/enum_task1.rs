@@ -1,0 +1,40 @@
+fn main() {
+    let meth = HttpMethod::DELETE;
+    let status = HttpStatus::ServerError(8, "No Space".to_string());
+    println!("method {}", meth.method_name());
+    println!("status {}", status.describe_status());
+}
+
+enum HttpMethod {
+    GET,
+    POST,
+    PUT,
+    DELETE,
+}
+
+impl HttpMethod {
+    fn method_name(self) -> &'static str {
+        match self {
+            Self::GET => "GET",
+            Self::POST => "POST",
+            Self::DELETE => "DELETE",
+            Self::PUT => "PUT",
+        }
+    }
+}
+
+enum HttpStatus {
+    Ok(u16),
+    NotFound(String),
+    ServerError(u16, String),
+}
+
+impl HttpStatus {
+    fn describe_status(self) -> String {
+        match self {
+            Self::Ok(code) => format!("Ok with code {code}"),
+            Self::NotFound(err) => format!("NotFound with Err {err}"),
+            Self::ServerError(code, err) => format!("ServerError with code {code} and err {err}"),
+        }
+    }
+}
