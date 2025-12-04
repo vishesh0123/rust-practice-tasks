@@ -1,3 +1,14 @@
+// Task: Racing Futures with yield_now
+//
+// This task demonstrates:
+// - Racing two futures with trpl::race
+// - Using yield_now() to allow cooperative multitasking
+// - Handling CPU-intensive work in async contexts
+// - Fairness in scheduling with yield points
+//
+// Key Learning: yield_now() creates opportunities for the runtime to switch between tasks,
+// enabling fair scheduling of CPU-intensive work even without true parallelism.
+
 fn main() {
     trpl::run(async {
         let futa = cpu_intensive_work("Task A", 100_000);

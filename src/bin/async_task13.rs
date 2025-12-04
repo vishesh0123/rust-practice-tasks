@@ -1,3 +1,15 @@
+// Task: Self-Referential Structs with Pin
+//
+// This task demonstrates:
+// - Creating self-referential data structures
+// - Using Pin to prevent moving after initialization
+// - Understanding memory safety with internal pointers
+// - Using unsafe code to dereference raw pointers
+// - The relationship between Pin and futures
+//
+// Key Learning: Pin ensures self-referential structures remain at fixed memory addresses,
+// preventing unsound behavior when dealing with internal pointers.
+
 use std::{
     pin::{Pin, pin},
     ptr::null,

@@ -1,3 +1,15 @@
+// Task: Merging and Combining Multiple Streams
+//
+// This task demonstrates:
+// - Converting channels into streams with ReceiverStream
+// - Merging multiple streams with merge()
+// - Applying stream adaptors like throttle() and timeout()
+// - Handling errors from stream operations
+// - Spawning concurrent tasks that send data to channels
+//
+// Key Learning: Multiple streams can be merged together, throttled, and composed
+// to build complex async data pipelines with error handling.
+
 use std::{pin::pin, time::Duration};
 
 use trpl::{ReceiverStream, StreamExt};

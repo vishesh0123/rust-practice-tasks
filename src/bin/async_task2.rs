@@ -1,3 +1,13 @@
+// Task: Lazy Futures and join3
+//
+// This task demonstrates:
+// - Creating async closures that are not immediately executed
+// - Using `trpl::join3()` to combine three futures concurrently
+// - The laziness of futures (work doesn't start until awaited)
+// - Using `join3()` to wait for all three futures and collect their results
+//
+// Key Learning: Futures are lazy and do not execute until explicitly awaited. `join3()` provides a convenient way to await exactly three futures concurrently and retrieve all their results.
+
 use std::{
     thread,
     time::{Duration, Instant},

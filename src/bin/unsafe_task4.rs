@@ -1,3 +1,16 @@
+// Task: Splitting Mutable Slices with Raw Pointers
+//
+// This task demonstrates:
+// - Why safe mutable slicing requires unsafe code under the hood
+// - Violating the borrow checker's rules safely through manual verification
+// - The split_at_mut pattern: creating two non-overlapping mutable references
+// - Pointer arithmetic validation before dereferencing
+// - From_raw_parts_mut for reconstructing mutable slices from raw pointers
+// - Error handling strategies for unsafe functions (panic vs Option)
+// - Proper SAFETY documentation for complex unsafe patterns
+//
+// Key Learning: The borrow checker cannot understand that two slices created from a single mutable reference are non-overlapping in memory. Raw pointers let us prove this manually, which is why split_at_mut is a fundamental building block in safe abstractions like iterators and sorting.
+
 fn main() {
     let mut data = [1, 2, 3, 4, 5, 6];
     let len = data.len();

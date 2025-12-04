@@ -1,3 +1,14 @@
+// Task: Task Spawning with JoinHandles
+//
+// This task demonstrates:
+// - Spawning independent async tasks using `trpl::spawn_task()`
+// - Collecting JoinHandles to track spawned tasks
+// - Awaiting multiple spawned tasks to completion
+// - Re-spawning tasks for post-processing (retrieving and handling results)
+// - Concurrent execution of multiple background tasks
+//
+// Key Learning: `spawn_task()` allows you to create independent concurrent tasks and retrieve their results later via JoinHandles, enabling powerful concurrent patterns like gathering results from multiple operations.
+
 use std::time::{Duration, Instant};
 
 fn main() {

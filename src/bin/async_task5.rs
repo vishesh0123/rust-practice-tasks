@@ -1,3 +1,14 @@
+// Task: Racing Futures and Timeout Patterns
+//
+// This task demonstrates:
+// - Using `trpl::race()` to execute two futures concurrently and return the first result
+// - Implementing timeout logic with a separate async function
+// - Pattern matching on `Either::Left` (success) and `Either::Right` (timeout)
+// - Handling success and error cases from racing futures
+// - Practical timeout patterns for async operations
+//
+// Key Learning: `race()` allows you to implement timeout patterns and competitive operations where the first future to complete determines the outcome, useful for operations that need timeouts or fallback handling.
+
 use std::time::Duration;
 
 use trpl::Either;

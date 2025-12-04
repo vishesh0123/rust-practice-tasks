@@ -1,3 +1,15 @@
+// Task: Implementing a Custom Future
+//
+// This task demonstrates:
+// - Implementing the Future trait from scratch
+// - Understanding Poll, Context, and waker mechanics
+// - Using Pin for memory safety in custom futures
+// - Waking futures to resume execution
+// - Building a custom time-based delay future
+//
+// Key Learning: The Future trait's poll method uses wakers and the Poll enum to enable
+// the runtime to efficiently manage thousands of concurrent tasks with minimal overhead.
+
 use std::{
     pin::Pin,
     task::{Context, Poll},

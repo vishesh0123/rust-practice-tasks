@@ -1,3 +1,14 @@
+// Task: Dynamic Future Collections with join_all
+//
+// This task demonstrates:
+// - Creating collections of heterogeneous futures using trait objects
+// - Boxing futures with `Box::pin()` to use trait objects in collections
+// - Using `Pin<Box<dyn Future>>` for dynamic dispatch of futures
+// - Using `trpl::join_all()` to await all futures in a collection
+// - Handling variable numbers of futures at runtime
+//
+// Key Learning: `join_all()` combined with boxed trait objects enables awaiting an arbitrary number of futures collected at runtime, essential for patterns where the number of concurrent operations isn't known at compile time.
+
 use std::{
     pin::Pin,
     time::{Duration, Instant},

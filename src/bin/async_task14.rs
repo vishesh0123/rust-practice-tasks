@@ -1,3 +1,15 @@
+// Task: Integrating Blocking Code with Async
+//
+// This task demonstrates:
+// - Spawning OS threads for blocking CPU-bound work
+// - Communicating between threads and async tasks via channels
+// - Converting channels to streams with ReceiverStream
+// - Consuming stream data in async contexts
+// - Coordinating synchronous and asynchronous code
+//
+// Key Learning: OS threads handle blocking work while channels enable communication
+// between sync and async code, allowing integration of CPU-bound tasks into async applications.
+
 use std::{thread, time::Duration};
 
 use trpl::{ReceiverStream, StreamExt};

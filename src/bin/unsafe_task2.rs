@@ -1,3 +1,15 @@
+// Task: Pointer Arithmetic and Lifetime Constraints
+//
+// This task demonstrates:
+// - Pointer arithmetic using .add() for safe offset calculation
+// - Creating unsafe functions with proper SAFETY documentation comments
+// - Converting raw pointers to slices with from_raw_parts
+// - Why unconstrained lifetimes in unsafe functions are dangerous
+// - How lifetime correctness cannot be verified by the compiler with raw pointers
+// - The critical importance of caller responsibility in unsafe abstractions
+//
+// Key Learning: When wrapping raw pointers, unconstrained lifetimes (like 'a chosen by the caller) can allow dangling pointers in safe code. The SAFETY contract must explicitly document all preconditions the caller must uphold.
+
 fn main() {
     let mut data = [10, 20, 30, 40, 50];
     let ptr_to_data = &raw mut data[0];

@@ -1,3 +1,13 @@
+// Task: Concurrent Futures with join
+//
+// This task demonstrates:
+// - Creating multiple async functions that return futures
+// - Combining futures with `trpl::join()` for concurrent execution
+// - Measuring execution time to verify concurrent (not sequential) behavior
+// - The difference between creating futures and awaiting them
+//
+// Key Learning: Using `join()` allows multiple futures to execute concurrently, completing in the time of the longest future rather than the sum of all durations.
+
 use std::time::{Duration, Instant};
 
 fn main() {

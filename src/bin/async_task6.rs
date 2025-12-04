@@ -1,3 +1,15 @@
+// Task: Complex Async Patterns with Channels and Data Aggregation
+//
+// This task demonstrates:
+// - Spawning multiple concurrent tasks using channels for communication
+// - Collecting and aggregating results from multiple async operations
+// - Using structs to organize complex return data (PageResult)
+// - Processing and summarizing data received through channels
+// - Sorting and filtering results based on collected data
+// - Implementing complex concurrent workflows with proper cleanup (drop)
+//
+// Key Learning: Combining spawned tasks, channels, and result aggregation enables building complex concurrent systems that fetch, process, and analyze data from multiple sources while maintaining clean separation of concerns.
+
 use itertools::Itertools;
 use std::time::{Duration, Instant};
 

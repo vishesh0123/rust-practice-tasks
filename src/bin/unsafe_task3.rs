@@ -1,3 +1,15 @@
+// Task: PhantomData and Variance in Generic Types
+//
+// This task demonstrates:
+// - Why PhantomData is essential for encoding lifetimes in raw pointer structs
+// - The problem of unconstrained lifetimes when using raw pointers
+// - How PhantomData<&'a T> enforces lifetime constraints at compile time
+// - Variance: covariance in lifetimes enabled by PhantomData
+// - Safe abstractions around raw pointers with proper lifetime tracking
+// - Implementing custom iterator methods (iter, get) on raw pointer-based types
+//
+// Key Learning: PhantomData is not a runtime overhead—it's purely a compile-time tool that makes the type system "pretend" to hold certain types, enabling the compiler to enforce lifetime correctness and prevent dangling pointers in safe wrapper code.
+
 use std::marker::PhantomData;
 
 fn main() {

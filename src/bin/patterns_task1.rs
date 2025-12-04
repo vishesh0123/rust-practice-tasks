@@ -1,3 +1,19 @@
+// Task: Advanced Pattern Matching and Destructuring
+//
+// This task demonstrates:
+// - Enum destructuring with named fields and tuple variants
+// - Guard clauses (match guards) for conditional pattern matching
+// - Range patterns (1..=100, a @ 100..=200) with binding
+// - Wildcard patterns and ignore patterns (.., _, ...)
+// - Nested destructuring in tuples and enums
+// - Pattern matching in function parameters
+// - Variable binding and shadowing in match expressions
+// - The @ binding operator for capturing matched values
+// - if let patterns and while let patterns
+// - Composite patterns: matching tuples of enums
+//
+// Key Learning: Patterns are a fundamental Rust feature that enable safe destructuring of complex data structures. Pattern matching combines extraction, validation, and binding into a single expressive construct, reducing errors from manual field access.
+
 fn main() {
     println!("=== Pattern Matching Mastery Demo ===\n");
 

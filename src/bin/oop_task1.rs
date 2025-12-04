@@ -1,3 +1,15 @@
+// Task: Trait Objects and Polymorphism
+//
+// This task demonstrates:
+// - Trait objects using `Box<dyn Trait>` for dynamic polymorphism
+// - Heterogeneous collections storing different types implementing the same trait
+// - Runtime polymorphism allowing different types to have different implementations
+// - Type safety enforcement at compile time (only types implementing Draw can be added)
+//
+// Key Learning: Trait objects enable storing different concrete types in the same collection
+// by treating them through their common trait interface, providing runtime polymorphism while
+// maintaining type safety.
+
 fn main() {
     let s = Screen {
         components: vec![

@@ -1,3 +1,14 @@
+// Task: Channels for Inter-Task Communication
+//
+// This task demonstrates:
+// - Creating async channels using `trpl::channel()`
+// - Cloning senders to pass to multiple spawned tasks
+// - Sending messages from async tasks through channels
+// - Receiving messages sequentially via `rx.recv().await`
+// - Coordinating work across multiple concurrent tasks using message passing
+//
+// Key Learning: Channels enable safe message passing between async tasks, allowing tasks to communicate progress or results without sharing mutable state, making complex concurrent patterns easier to reason about.
+
 use std::time::{Duration, Instant};
 
 fn main() {

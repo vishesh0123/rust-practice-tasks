@@ -1,3 +1,15 @@
+// Task: Encapsulation and Data Abstraction
+//
+// This task demonstrates:
+// - Encapsulation by hiding internal data structure (list and average fields are private)
+// - Maintaining invariants by controlling access through public methods only
+// - Optimizing expensive operations (caching the average instead of recalculating)
+// - Providing a clean public interface while protecting implementation details
+//
+// Key Learning: Encapsulation in Rust allows you to hide implementation details and maintain
+// data invariants by exposing only necessary methods, enabling optimizations without breaking
+// the public API.
+
 fn main() {
     let mut c = AveragedCollection::new();
     c.add(10);

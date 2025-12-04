@@ -1,3 +1,16 @@
+// Task: State Pattern with Runtime Polymorphism
+//
+// This task demonstrates:
+// - The State design pattern using trait objects for dynamic behavior dispatch
+// - Encapsulating state-specific behavior within different state implementations
+// - State transitions managed through trait methods returning new boxed states
+// - Restricting valid operations at runtime based on the current state
+// - Using `Option<Box<dyn State>>` to manage state ownership and transitions
+//
+// Key Learning: The State pattern with trait objects allows behavior to change based on the
+// current state at runtime, with invalid transitions caught through method signatures rather
+// than compile-time types.
+
 fn main() {
     let mut post = Post::new();
     post.add_text("I ate a salad for lunch today");

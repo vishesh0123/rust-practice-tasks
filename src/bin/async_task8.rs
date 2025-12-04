@@ -1,3 +1,14 @@
+// Task: Concurrent Downloads with join_all
+//
+// This task demonstrates:
+// - Using join_all to run multiple futures concurrently
+// - Pinning futures for trait object storage
+// - Measuring concurrent execution time vs sequential time
+// - Working with heterogeneous futures using trait objects
+//
+// Key Learning: join_all allows multiple independent futures to run concurrently,
+// completing all tasks faster than running them sequentially.
+
 use std::{
     pin::{Pin, pin},
     time::{Duration, Instant},

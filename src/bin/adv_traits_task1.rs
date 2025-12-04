@@ -1,3 +1,17 @@
+// Task: Associated Types and Generic Trait Implementations
+//
+// This task demonstrates:
+// - Trait associated types (type Item, type Error) and their benefits over generic parameters
+// - Implementing the same trait for different types with different associated type bindings
+// - The DataSource pattern: a trait that abstracts over data origins (files, ranges, etc.)
+// - Using Infallible as an associated error type for fallible-proof implementations
+// - Generic functions constrained by trait bounds (drain_source<S: DataSource>)
+// - Accessing associated types in generic contexts (S::Item, S::Error)
+// - Result types in trait methods and error handling propagation
+// - Iterator-like patterns using fetch_next() and Result<Option<T>>
+//
+// Key Learning: Associated types enable more concise and self-documenting trait implementations than generic parameters. When a trait describes a relationship where each implementor has specific item and error types, associated types make the contract clear at the implementation site.
+
 use std::convert::Infallible;
 
 fn main() {

@@ -1,3 +1,14 @@
+// Task: Raw Pointers and Aliasing Rules
+//
+// This task demonstrates:
+// - Creating raw pointers with &raw const and &raw mut
+// - Dereferencing raw pointers in unsafe blocks
+// - Why Rust allows simultaneous *const and *mut pointers to the same location
+// - The distinction between reference aliasing rules and raw pointer semantics
+// - How the "danger zone" is at dereference, not at pointer creation
+//
+// Key Learning: Raw pointers defer responsibility to the programmer at the point of use (dereference), not at creation. Unlike references, multiple raw pointers can coexist to the same memory because their safety is verified during unsafe dereferencing, not at creation.
+
 fn main() {
     let mut value = 42;
     let const_ptr = &raw const value;

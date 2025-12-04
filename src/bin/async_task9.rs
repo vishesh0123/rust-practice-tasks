@@ -1,3 +1,14 @@
+// Task: Stream Operations - Filter, Map, and Take
+//
+// This task demonstrates:
+// - Creating streams from iterators
+// - Chaining stream adaptors (filter, map, take)
+// - Consuming streams with next() in an async context
+// - Composing stream transformations
+//
+// Key Learning: Streams provide lazy, composable transformations similar to iterators,
+// but work in async contexts and can be consumed asynchronously.
+
 use trpl::StreamExt;
 
 fn main() {

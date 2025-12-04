@@ -1,3 +1,16 @@
+// Task: State Pattern with Type-Level Encoding
+//
+// This task demonstrates:
+// - The State pattern using distinct types instead of trait objects
+// - Compile-time enforcement of valid state transitions through different types
+// - Type state pattern where each state is a separate struct with only valid methods
+// - Preventing invalid operations at compile time (no runtime checks needed)
+// - Ownership-based state transitions using consuming methods
+//
+// Key Learning: Type-level state encoding provides compile-time safety by using the type
+// system to enforce valid state transitions, making invalid states unrepresentable in code
+// and eliminating runtime assertion checks.
+
 fn main() {
     let mut draft = Post::new(); // Type: DraftPost
     draft.add_text("I ate a salad for lunch today");
